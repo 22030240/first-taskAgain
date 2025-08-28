@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Input Types Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background: #f5f7fa;
+    }
+    h1 {
+      text-align: center;
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+    input, select, textarea, button {
+      width: 100%;
+      padding: 8px;
+      margin-top: 4px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    button {
+      background: #007bff;
+      color: white;
+      border: none;
+      margin-top: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Input Types Demo</h1>
+
+  <form>
+    <!-- Basic text input -->
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name">
+
+    <!-- Email input -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email">
+
+    <!-- Password -->
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password">
+
+    <!-- Number -->
+    <label for="age">Age:</label>
+    <input type="number" id="age" name="age" min="1" max="120">
+
+    <!-- Date -->
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob">
+
+    <!-- Time -->
+    <label for="appt">Appointment Time:</label>
+    <input type="time" id="appt" name="appt">
+
+    <!-- File Upload (Image) -->
+    <label for="photo">Upload Image:</label>
+    <input type="file" id="photo" name="photo" accept="image/*">
+
+    <!-- Color Picker -->
+    <label for="favcolor">Favorite Color:</label>
+    <input type="color" id="favcolor" name="favcolor">
+
+    <!-- Dropdown -->
+    <label for="gender">Gender:</label>
+    <select id="gender" name="gender">
+      <option value="">-- Select --</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+      <option value="other">Other</option>
+    </select>
+
+    <!-- Radio Buttons -->
+    <label>Subscription:</label>
+    <input type="radio" id="free" name="plan" value="free">
+    <label for="free">Free</label>
+    <input type="radio" id="pro" name="plan" value="pro">
+    <label for="pro">Pro</label>
+
+    <!-- Checkbox -->
+    <label>
+      <input type="checkbox" name="terms"> I agree to the terms & conditions
+    </label>
+
+    <!-- Textarea -->
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="4"></textarea>
+
+    <!-- Submit button -->
+    <button type="submit">Submit</button>
+  </form>
+
+</body>
+</html>
